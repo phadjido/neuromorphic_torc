@@ -1,0 +1,3 @@
+numpy>=1.26
+torch>=2.3
+# TorcPy demo also requires the CEID-HPCLAB/torc_py repository and mpi4py.
